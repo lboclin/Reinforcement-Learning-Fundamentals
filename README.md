@@ -1,10 +1,20 @@
 # Reinforcement Learning Fundamentals
 
-This repository armazanes all the projects that I have done during the reading of the book RL Introduction by Sutton and Barto.
-All the implementations in this book was done by me without using generative AI to code.
+This repository contains a collection of projects developed during my studies of the textbook *"Reinforcement Learning: An Introduction"* by Richard S. Sutton and Andrew G. Barto.
 
-## Chapter 01:
-The idea is to solve the game of Tic-Tac-Toe using an agent, Temporal Difference (TD) learning, self-play, and a tabular method to evaluate the states of the game.
+The core objective of this repository is educational. To ensure a deep, mathematical, and practical understanding of Reinforcement Learning concepts, **all algorithms and environments in this repository were implemented entirely from scratch in C++**.
 
-## Chapter 02:
-The idea here is to implement a Contextual Bandits environment and solve it using a contextual version of the Gradient-Bandit algorithm.
+## Repository Structure
+
+### [Chapter 01: Tic-Tac-Toe with TD Learning](./Chapter_01_TicTacToe)
+An implementation of a Reinforcement Learning agent capable of playing Tic-Tac-Toe. The agent learns optimal strategies through self-play using Temporal Difference (TD) learning and a tabular method to evaluate game states.
+
+### [Chapter 02: Contextual Bandits](./Chapter_02_Contextual_Bandits)
+An exploration of the exploration-exploitation dilemma. This project implements a Contextual Bandits environment and solves it using a contextual version of the Gradient-Bandit algorithm, tracking action preferences through gradient ascent and soft-max distributions.
+
+## Technologies Used
+* **C++** (Standard Library, `<random>`, `<cmath>`)
+* **Python** (Pandas, Matplotlib)
+
+## How to Navigate
+Each chapter's folder contains its own self-contained source code, compiled execution instructions, and a specific `README.md` detailing the mathematical background and the results (such as learning curves and convergence graphs) of the respective algorithms.
