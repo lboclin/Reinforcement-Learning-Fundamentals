@@ -12,6 +12,9 @@ An implementation of a Reinforcement Learning agent capable of playing Tic-Tac-T
 ### [Chapter 02: Contextual Bandits](./Chapter_02_Contextual_Bandits)
 An exploration of the exploration-exploitation dilemma. This project implements a Contextual Bandits environment and solves it using a contextual version of the Gradient-Bandit algorithm, tracking action preferences through gradient ascent and soft-max distributions.
 
+### [Chapter 06: Q-Learning vs SARSA (Cliff Walking)](./Chapter_06_Cliff_Walking)
+A comparative analysis of On-policy and Off-policy Temporal-Difference (TD) control. This project implements the "Cliff Walking" gridworld to demonstrate the fundamental behavioral differences between SARSA and Q-Learning. It explores how each algorithm manages the trade-off between maximizing long-term reward and mitigating the risks of exploration, especially as the magnitude of environmental penalties increases.
+
 ## Technologies Used
 * **C++** (Standard Library, `<random>`, `<cmath>`)
 * **Python** (Pandas, Matplotlib)
